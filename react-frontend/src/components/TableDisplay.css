@@ -1,0 +1,62 @@
+/* src/components/TableDisplay.css */
+.table-display {
+    width: 100%;
+  }
+  
+  .table-display h2 {
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 0.5rem;
+    font-size: 1.5rem;
+  }
+  
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+  }
+  
+  .data-table th {
+    background-color: #34495e;
+    color: white;
+    padding: 1rem;
+    text-align: left;
+    font-weight: 600;
+    border: 1px solid #2c3e50;
+  }
+  
+  .data-table td {
+    padding: 0.75rem 1rem;
+    border: 1px solid #ddd;
+    color: black;
+  }
+  
+  .data-table tr:nth-child(even) {
+    background-color: #f8f9fa;
+  }
+  
+  .data-table tr:hover {
+    background-color: #e8f4f8;
+  }
+  
+  .description-cell {
+    font-weight: 500;
+    color: #2c3e50;
+    min-width: 250px;
+  }
+  
+  .value-cell {
+    text-align: right;
+    font-family: 'Courier New', monospace;
+    min-width: 120px;
+  }
+  
+  .source {
+    text-align: right;
+    font-style: italic;
+    color: #666;
+    font-size: 0.9rem;
+    margin-top: 1rem;
+  }

@@ -1,0 +1,54 @@
+/* src/components/TableOfContents.css */
+.table-of-contents {
+    width: 320px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+    height: fit-content;
+    position: sticky;
+    top: 2rem;
+  }
+  
+  .table-of-contents h2 {
+    margin: 0 0 1.5rem 0;
+    color: #2c3e50;
+    font-size: 1.3rem;
+    font-weight: 600;
+    border-bottom: 3px solid #3498db;
+    padding-bottom: 0.75rem;
+  }
+  
+  .table-of-contents ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .table-of-contents li {
+    margin-bottom: 0.5rem;
+  }
+  
+  .table-of-contents button {
+    width: 100%;
+    text-align: left;
+    padding: 1rem;
+    border: none;
+    background: none;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.4;
+    border: 1px solid transparent;
+  }
+  
+  .table-of-contents button:hover {
+    background-color: #e3f2fd;
+    color: #1976d2;
+    border-color: #bbdefb;
+    transform: translateY(-1px);
+  }
+  
+  .table-of-contents button.active
